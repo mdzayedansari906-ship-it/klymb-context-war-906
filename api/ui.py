@@ -224,7 +224,7 @@ HTML = r"""<!DOCTYPE html>
 
   <details class="card own">
     <summary class="fold-summary" style="list-style:none;cursor:pointer;padding:18px 22px;display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);font-size:15px">
-      <span style="width:26px;height:26px;border-radius:999px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:13px;font-weight:700">2</span>
+      <span style="width:26px;height:26px;border-radius:999px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:15px;font-weight:700;line-height:1">+</span>
       Use your own case
       <span style="margin-left:auto;color:var(--muted);font-size:13px;font-weight:500">optional</span>
     </summary>
