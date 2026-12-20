@@ -9,8 +9,8 @@ corrections, persuasive messages). It answers one thing:
 
 Built for **Klymb Vibe Code Hackathon - Problem 1 (Context War)**.
 
-- Live URL: `https://<your-project>.vercel.app` <!-- fill this in after deploying -->
-- Deployed commit: `<paste the short commit hash from GitHub here>` <!-- fill this in -->
+- Live URL: `https://klymb-context-war-906.vercel.app`
+- Deployed commit: `98e8b34` (the app build; README-only commits after it do not change the running service)
 - Demo UI: the root URL of the deployment
 
 The decision is made by plain deterministic Python. No language model runs in the
@@ -42,7 +42,7 @@ Against a running or deployed server as well:
 
 ```bash
 python tests.py --url http://127.0.0.1:8000
-python tests.py --url https://<your-project>.vercel.app
+python tests.py --url https://klymb-context-war-906.vercel.app
 ```
 
 ---
