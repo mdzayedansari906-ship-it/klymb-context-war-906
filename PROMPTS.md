@@ -138,6 +138,17 @@ quote each record, "records left out" and "how this was decided" folds, and an o
 paste-your-own-case box. Every line on the page still comes from the engine's own response
 or from the record text: no new data, no invented reasons, no model in the decision path.
 
+### 13. Warm the colours up
+
+> The palette feels cold and generic. Use three colours that hold together - a base, a
+> darker shade, and one accent that ties them - and make it feel premium. Use emoji only
+> if they sit with the new colours.
+
+Moved to a warm ivory base, near-black ink for text, and a bronze accent used for the
+button, the step numbers, the selected case and the evidence markers. The verdict colours
+were muted to match: deep green, brick red, olive amber. No emoji: the status marks are
+drawn icons, and coloured emoji fought the muted palette instead of sitting in it.
+
 ---
 
 ## What I would do with more time
