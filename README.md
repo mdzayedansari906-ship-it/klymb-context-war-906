@@ -10,7 +10,7 @@ corrections, persuasive messages). It answers one thing:
 Built for **Klymb Vibe Code Hackathon - Problem 1 (Context War)**.
 
 - Live URL: `https://klymb-context-war-906.vercel.app`
-- Deployed commit: `038b74a` (the app build, including the friendly UI rebuild; README-only commits after it do not change the running service)
+- Deployed commit: `b044b96` (the app build: friendly UI, warm palette; README-only commits after it do not change the running service)
 - Demo UI: the root URL of the deployment
 
 The decision is made by plain deterministic Python. No language model runs in the
