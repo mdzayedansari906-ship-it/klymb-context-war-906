@@ -123,6 +123,21 @@ Kept the app as one FastAPI `app` in `app.py` (the entrypoint Vercel looks for) 
 The demo case returned `eligible` with `D1, D3, D5` over HTTP, junk bodies returned a
 valid `insufficient_info` with 200, and 16/16 tests passed against the running server.
 
+### 12. Make the page friendly for someone who is not technical
+
+> The UI feels heavy and technical. Look at two or three simple, friendly product UIs, pick
+> one style, and rebuild the same page in it: less text, bigger elements, clear steps,
+> icons, and an answer a first-time visitor understands without reading anything else.
+> Same functionality, nothing faked.
+
+Compared how Wise, Perplexity and Linear put one job on one screen: one question, one
+obvious action, the answer in plain words, and the supporting detail folded away. The page
+became a light single-column layout - eight named cases as one-tap cards, the question as
+the headline, a plain verdict ("Yes. 3 records prove it."), numbered source cards that
+quote each record, "records left out" and "how this was decided" folds, and an optional
+paste-your-own-case box. Every line on the page still comes from the engine's own response
+or from the record text: no new data, no invented reasons, no model in the decision path.
+
 ---
 
 ## What I would do with more time
